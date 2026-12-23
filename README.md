@@ -1,32 +1,31 @@
-# Hi, I'm Al-Ameen👋
+# Hi, I'm Al-Ameen.
 
-I build software, AI systems, and business products.
+I build software, AI systems, and products that solve real-world problems.
 
-My focus is simple: solve real problems with technology.
+My interests span:
 
-I'm particularly interested in:
+- AI agents and autonomous systems
+- Knowledge and memory architectures
+- Developer tools and infrastructure
+- Productivity and business software
+- Human–AI collaboration
 
-* AI agents and autonomous systems
-* Knowledge and memory architectures
-* Productivity and business software
-* Developer tools
-* Human–AI collaboration
+I approach engineering from a problem-first perspective: identify friction, understand the underlying problem, and build practical solutions that make things simpler, faster, or more effective.
 
-Most of my projects start the same way: find an expensive, frustrating, or repetitive problem, then build a solution that removes friction.
-
-I enjoy working at the intersection of engineering, product design, and business strategy. Rather than chasing trends, I prefer building tools that create measurable value for individuals and organizations.
+I enjoy working across engineering, product design, and business strategy. I'm particularly interested in building reliable AI-powered systems that go beyond impressive demos to deliver genuine value.
 
 ### Philosophy
 
-Technology should help people spend less time managing processes and more time solving meaningful problems.
+Technology should reduce the effort spent managing processes and create more room for meaningful work.
 
-AI is a powerful tool, but quality, reliability, and user value matter more than generating code faster.
+AI can expand what's possible, but reliability, thoughtful engineering, and user value should always come first.
 
-### Currently Building
+### Currently Exploring
 
-* Meeting intelligence and knowledge capture systems
-* Organizational memory platforms
-* Business workflow automation tools
-* AI-powered productivity applications
+- Meeting intelligence and knowledge capture
+- Organizational memory and context systems
+- AI-powered developer tools
+- Business workflow automation
+- Local-first and agent-driven software
 
-Always learning. Always building.
+Always learning, experimenting, and building.
